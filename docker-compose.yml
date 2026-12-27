@@ -1,0 +1,73 @@
+services:
+  api:
+    build:
+      context: ./backend
+      # Хост резолвит pypi.org только в AAAA, а IPv6 на машине нет: сборка в
+      # bridge-сети падает с "Network is unreachable". Host-сеть заставляет pip
+      # идти по IPv4 хоста.
+      network: host
+    ports:
+      - "8000:8000"
+    environment:
+      NDL_REDIS_URL: redis://redis:6379/0
+      # Задания харвестинга пишутся в файл на хосте: перезапуск контейнера их
+      # не теряет. Без NDL_HARVEST_DB хранилище остаётся в памяти процесса.
+      NDL_HARVEST_DB: /data/harvest.db
+      NDL_CORS_ORIGINS: '["http://localhost:5173","http://127.0.0.1:5173"]'
+      NDL_DEBUG: "false"
+      # Токен админских эндпоинтов (/api/v1/harvest/*, /api/v1/admin/*). Пока
+      # пусто — они открыты; в проде задайте длинную случайную строку и ходите
+      # с заголовком X-Admin-Token.
+      # NDL_ADMIN_TOKEN: change-me
+      # Держим 1 воркер: задания OAI-PMH харвестинга живут в одном процессе
+      # (список/отмена/прогресс завязаны на него), поэтому второй воркер
+      # перестаёт видеть чужие задания. Растить пропускную способность нужно
+      # репликами сервиса за балансировщиком (ТЗ §9.1), а не воркерами.
+      WEB_CONCURRENCY: "1"
+    volumes:
+      - ./data/harvest:/data
+    depends_on:
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ./visualization
+      network: host
+    ports:
+      - "5173:80"
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+
+  # Режим разработки: Vite с hot reload на исходниках из репозитория.
+  # node_modules не монтируется — внутри контейнера ставятся платформенные
+  # бинарники esbuild/swc, хостовые (с другой платформы) их ломают.
+  dev:
+    image: node:20-alpine
+    working_dir: /app
+    command: sh -c "npm ci && npm run dev -- --host 0.0.0.0"
+    environment:
+      # Прокси /api уходит на сервис api внутри сети compose.
+      VITE_API_TARGET: http://api:8000
+    volumes:
+      - ./visualization:/app
+      - /app/node_modules
+    ports:
+      - "5174:5173"
+
+  redis:
+    image: redis:7-alpine
+    # AOF + RDB: кэш переживает перезапуск контейнера и не греется с нуля.
+    command: ["redis-server", "--appendonly", "yes", "--appendfsync", "everysec", "--save", "60", "1"]
+    volumes:
+      - ./data/redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 5s
+    restart: unless-stopped

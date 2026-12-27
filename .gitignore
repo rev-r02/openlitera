@@ -1,0 +1,15 @@
+# Локальные зависимости, кэши и артефакты сборки
+backend/.deps/
+backend/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+visualization/node_modules/
+visualization/dist/
+
+# Данные прод-развёртывания и секреты (создаются deploy/deploy.sh)
+data/
+.env
+.env.prod
+.env.*.local

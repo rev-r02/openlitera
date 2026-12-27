@@ -1,0 +1,235 @@
+<searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/">
+  <version>1.2</version>
+  <numberOfRecords>78036</numberOfRecords>
+  <nextRecordPosition>3</nextRecordPosition>
+  <extraResponseData>
+    &lt;facets&gt;
+      &lt;lst name="REPOSITORY_NO"&gt;
+        &lt;int name="R100000002"&gt;27358&lt;/int&gt;
+        &lt;int name="R000000004"&gt;15547&lt;/int&gt;
+        &lt;int name="R100000136"&gt;10313&lt;/int&gt;
+        &lt;int name="R100000001"&gt;7816&lt;/int&gt;
+        &lt;int name="R100000094"&gt;3672&lt;/int&gt;
+        &lt;int name="R000000025"&gt;2583&lt;/int&gt;
+        &lt;int name="R100000039"&gt;2149&lt;/int&gt;
+        &lt;int name="R100000103"&gt;1458&lt;/int&gt;
+        &lt;int name="R000000038"&gt;919&lt;/int&gt;
+        &lt;int name="R100000102"&gt;853&lt;/int&gt;
+        &lt;int name="R100000086"&gt;627&lt;/int&gt;
+        &lt;int name="R100000151"&gt;490&lt;/int&gt;
+        &lt;int name="R100000038"&gt;404&lt;/int&gt;
+        &lt;int name="R100000137"&gt;323&lt;/int&gt;
+        &lt;int name="R100000134"&gt;288&lt;/int&gt;
+        &lt;int name="R000000054"&gt;281&lt;/int&gt;
+        &lt;int name="R100000113"&gt;239&lt;/int&gt;
+        &lt;int name="R000000202"&gt;234&lt;/int&gt;
+        &lt;int name="R100000133"&gt;207&lt;/int&gt;
+        &lt;int name="R100000146"&gt;195&lt;/int&gt;
+        &lt;int name="R100000140"&gt;181&lt;/int&gt;
+        &lt;int name="R000000196"&gt;168&lt;/int&gt;
+        &lt;int name="R000000050"&gt;154&lt;/int&gt;
+        &lt;int name="R000000035"&gt;138&lt;/int&gt;
+        &lt;int name="R100000074"&gt;132&lt;/int&gt;
+        &lt;int name="R100000107"&gt;122&lt;/int&gt;
+        &lt;int name="R100000147"&gt;120&lt;/int&gt;
+        &lt;int name="R100000128"&gt;104&lt;/int&gt;
+        &lt;int name="R000000016"&gt;86&lt;/int&gt;
+        &lt;int name="R100000138"&gt;84&lt;/int&gt;
+        &lt;int name="R100000105"&gt;76&lt;/int&gt;
+        &lt;int name="R100000092"&gt;74&lt;/int&gt;
+        &lt;int name="R100000098"&gt;70&lt;/int&gt;
+        &lt;int name="R100000126"&gt;68&lt;/int&gt;
+        &lt;int name="R000000062"&gt;61&lt;/int&gt;
+        &lt;int name="R100000049"&gt;56&lt;/int&gt;
+        &lt;int name="R100000100"&gt;55&lt;/int&gt;
+        &lt;int name="R000000014"&gt;40&lt;/int&gt;
+        &lt;int name="R000000199"&gt;36&lt;/int&gt;
+        &lt;int name="R000000058"&gt;24&lt;/int&gt;
+        &lt;int name="R000000020"&gt;20&lt;/int&gt;
+        &lt;int name="R000000059"&gt;18&lt;/int&gt;
+        &lt;int name="R100000150"&gt;17&lt;/int&gt;
+        &lt;int name="R100000088"&gt;16&lt;/int&gt;
+        &lt;int name="R000000205"&gt;15&lt;/int&gt;
+        &lt;int name="R100000097"&gt;12&lt;/int&gt;
+        &lt;int name="R100000135"&gt;12&lt;/int&gt;
+        &lt;int name="R100000143"&gt;12&lt;/int&gt;
+        &lt;int name="R100000144"&gt;12&lt;/int&gt;
+        &lt;int name="R100000114"&gt;8&lt;/int&gt;
+      &lt;/lst&gt;
+      &lt;lst name="NDC"&gt;
+        &lt;int name="+"&gt;81&lt;/int&gt;
+        &lt;int name="0"&gt;557&lt;/int&gt;
+        &lt;int name="1"&gt;385&lt;/int&gt;
+        &lt;int name="2"&gt;3749&lt;/int&gt;
+        &lt;int name="3"&gt;1685&lt;/int&gt;
+        &lt;int name="4"&gt;791&lt;/int&gt;
+        &lt;int name="5"&gt;327&lt;/int&gt;
+        &lt;int name="6"&gt;540&lt;/int&gt;
+        &lt;int name="7"&gt;3567&lt;/int&gt;
+        &lt;int name="8"&gt;108&lt;/int&gt;
+        &lt;int name="9"&gt;8948&lt;/int&gt;
+        &lt;int name="A"&gt;63&lt;/int&gt;
+        &lt;int name="B"&gt;1&lt;/int&gt;
+        &lt;int name="C"&gt;11&lt;/int&gt;
+        &lt;int name="D"&gt;6&lt;/int&gt;
+        &lt;int name="E"&gt;14&lt;/int&gt;
+        &lt;int name="F"&gt;14&lt;/int&gt;
+        &lt;int name="G"&gt;11&lt;/int&gt;
+        &lt;int name="H"&gt;72&lt;/int&gt;
+        &lt;int name="J"&gt;1&lt;/int&gt;
+        &lt;int name="K"&gt;262&lt;/int&gt;
+        &lt;int name="L"&gt;12&lt;/int&gt;
+        &lt;int name="M"&gt;14&lt;/int&gt;
+        &lt;int name="N"&gt;62&lt;/int&gt;
+        &lt;int name="Q"&gt;2&lt;/int&gt;
+        &lt;int name="S"&gt;113&lt;/int&gt;
+        &lt;int name="T"&gt;374&lt;/int&gt;
+        &lt;int name="V"&gt;1&lt;/int&gt;
+        &lt;int name="０"&gt;315&lt;/int&gt;
+        &lt;int name="１"&gt;4&lt;/int&gt;
+        &lt;int name="２"&gt;96&lt;/int&gt;
+        &lt;int name="３"&gt;109&lt;/int&gt;
+        &lt;int name="４"&gt;14&lt;/int&gt;
+        &lt;int name="５"&gt;6&lt;/int&gt;
+        &lt;int name="６"&gt;43&lt;/int&gt;
+        &lt;int name="７"&gt;24&lt;/int&gt;
+        &lt;int name="８"&gt;2&lt;/int&gt;
+        &lt;int name="９"&gt;65&lt;/int&gt;
+        &lt;int name="Ｃ"&gt;16&lt;/int&gt;
+        &lt;int name="ｳ"&gt;4&lt;/int&gt;
+        &lt;int name="ｴ"&gt;13&lt;/int&gt;
+      &lt;/lst&gt;
+      &lt;lst name="ISSUED_DATE"&gt;
+        &lt;int name="0700"&gt;1&lt;/int&gt;
+        &lt;int name="1000"&gt;35&lt;/int&gt;
+        &lt;int name="1117"&gt;1&lt;/int&gt;
+        &lt;int name="1118"&gt;1&lt;/int&gt;
+        &lt;int name="1200"&gt;2&lt;/int&gt;
+        &lt;int name="1296"&gt;1&lt;/int&gt;
+        &lt;int name="1392"&gt;1&lt;/int&gt;
+        &lt;int name="1496"&gt;1&lt;/int&gt;
+        &lt;int name="1500"&gt;1&lt;/int&gt;
+        &lt;int name="1503"&gt;1&lt;/int&gt;
+        &lt;int name="1519"&gt;1&lt;/int&gt;
+        &lt;int name="1533"&gt;1&lt;/int&gt;
+        &lt;int name="1534"&gt;1&lt;/int&gt;
+        &lt;int name="1539"&gt;1&lt;/int&gt;
+        &lt;int name="1552"&gt;2&lt;/int&gt;
+        &lt;int name="1553"&gt;2&lt;/int&gt;
+        &lt;int name="1564"&gt;1&lt;/int&gt;
+        &lt;int name="1565"&gt;2&lt;/int&gt;
+        &lt;int name="1566"&gt;2&lt;/int&gt;
+        &lt;int name="1574"&gt;5&lt;/int&gt;
+        &lt;int name="1580"&gt;1&lt;/int&gt;
+        &lt;int name="1581"&gt;1&lt;/int&gt;
+        &lt;int name="1586"&gt;3&lt;/int&gt;
+        &lt;int name="1587"&gt;1&lt;/int&gt;
+        &lt;int name="1588"&gt;1&lt;/int&gt;
+        &lt;int name="1590"&gt;2&lt;/int&gt;
+        &lt;int name="1600"&gt;61&lt;/int&gt;
+        &lt;int name="1602"&gt;3&lt;/int&gt;
+        &lt;int name="1604"&gt;1&lt;/int&gt;
+        &lt;int name="1605"&gt;2&lt;/int&gt;
+        &lt;int name="1615"&gt;1&lt;/int&gt;
+        &lt;int name="1618"&gt;1&lt;/int&gt;
+        &lt;int name="1620"&gt;2&lt;/int&gt;
+        &lt;int name="1623"&gt;2&lt;/int&gt;
+        &lt;int name="1626"&gt;1&lt;/int&gt;
+        &lt;int name="1629"&gt;1&lt;/int&gt;
+        &lt;int name="1635"&gt;4&lt;/int&gt;
+        &lt;int name="1636"&gt;4&lt;/int&gt;
+        &lt;int name="1639"&gt;2&lt;/int&gt;
+        &lt;int name="1642"&gt;2&lt;/int&gt;
+        &lt;int name="1643"&gt;1&lt;/int&gt;
+        &lt;int name="1644"&gt;1&lt;/int&gt;
+        &lt;int name="1646"&gt;2&lt;/int&gt;
+        &lt;int name="1648"&gt;2&lt;/int&gt;
+        &lt;int name="1649"&gt;4&lt;/int&gt;
+        &lt;int name="1651"&gt;4&lt;/int&gt;
+        &lt;int name="1652"&gt;12&lt;/int&gt;
+        &lt;int name="1653"&gt;4&lt;/int&gt;
+        &lt;int name="1654"&gt;4&lt;/int&gt;
+        &lt;int name="1656"&gt;1&lt;/int&gt;
+      &lt;/lst&gt;
+      &lt;lst name="LIBRARY"&gt;
+        &lt;int name="国立国会図書館"&gt;42628&lt;/int&gt;
+        &lt;int name="大阪市立図書館"&gt;3859&lt;/int&gt;
+        &lt;int name="横浜市立図書館"&gt;3227&lt;/int&gt;
+        &lt;int name="さいたま市立中央図書館"&gt;2952&lt;/int&gt;
+        &lt;int name="岡山県立図書館"&gt;2704&lt;/int&gt;
+        &lt;int name="静岡市立中央図書館"&gt;2581&lt;/int&gt;
+        &lt;int name="長崎県立長崎図書館"&gt;2546&lt;/int&gt;
+        &lt;int name="堺市立中央図書館"&gt;2479&lt;/int&gt;
+        &lt;int name="秋田県立図書館"&gt;2418&lt;/int&gt;
+        &lt;int name="滋賀県立図書館"&gt;2382&lt;/int&gt;
+        &lt;int name="札幌市中央図書館"&gt;2308&lt;/int&gt;
+        &lt;int name="大阪府立中央図書館"&gt;2297&lt;/int&gt;
+        &lt;int name="広島市立中央図書館"&gt;2285&lt;/int&gt;
+        &lt;int name="東京都立中央図書館"&gt;2186&lt;/int&gt;
+        &lt;int name="名古屋市図書館"&gt;2183&lt;/int&gt;
+        &lt;int name="千葉市中央図書館"&gt;2145&lt;/int&gt;
+        &lt;int name="北海道立図書館"&gt;2019&lt;/int&gt;
+        &lt;int name="サピエ図書館"&gt;1911&lt;/int&gt;
+        &lt;int name="鳥取県立図書館"&gt;1881&lt;/int&gt;
+        &lt;int name="大分県立図書館"&gt;1827&lt;/int&gt;
+        &lt;int name="川崎市立図書館"&gt;1814&lt;/int&gt;
+        &lt;int name="徳島県立図書館"&gt;1729&lt;/int&gt;
+        &lt;int name="石川県立図書館"&gt;1657&lt;/int&gt;
+        &lt;int name="福井県立図書館"&gt;1622&lt;/int&gt;
+        &lt;int name="茨城県立図書館"&gt;1587&lt;/int&gt;
+        &lt;int name="相模原市立図書館"&gt;1572&lt;/int&gt;
+        &lt;int name="愛知県図書館"&gt;1564&lt;/int&gt;
+        &lt;int name="香川県立図書館"&gt;1564&lt;/int&gt;
+        &lt;int name="宮城県図書館"&gt;1531&lt;/int&gt;
+        &lt;int name="佐賀県立図書館"&gt;1525&lt;/int&gt;
+        &lt;int name="和歌山県立図書館"&gt;1501&lt;/int&gt;
+        &lt;int name="福島県立図書館"&gt;1401&lt;/int&gt;
+        &lt;int name="京都府立図書館"&gt;1384&lt;/int&gt;
+        &lt;int name="神奈川近代文学館"&gt;1330&lt;/int&gt;
+        &lt;int name="青森県立図書館"&gt;1309&lt;/int&gt;
+        &lt;int name="東京都立多摩図書館"&gt;1299&lt;/int&gt;
+        &lt;int name="福岡市総合図書館"&gt;1268&lt;/int&gt;
+        &lt;int name="福岡県立図書館"&gt;1262&lt;/int&gt;
+        &lt;int name="新潟県立図書館"&gt;1245&lt;/int&gt;
+        &lt;int name="山梨県立図書館"&gt;1237&lt;/int&gt;
+        &lt;int name="広島県立図書館"&gt;1210&lt;/int&gt;
+        &lt;int name="神奈川県立図書館"&gt;1208&lt;/int&gt;
+        &lt;int name="島根県立図書館"&gt;1182&lt;/int&gt;
+        &lt;int name="鹿児島県立図書館"&gt;1172&lt;/int&gt;
+        &lt;int name="富山県立図書館"&gt;1164&lt;/int&gt;
+        &lt;int name="岐阜県図書館"&gt;1155&lt;/int&gt;
+        &lt;int name="三重県立図書館"&gt;1152&lt;/int&gt;
+        &lt;int name="群馬県立図書館"&gt;1144&lt;/int&gt;
+        &lt;int name="高知県立図書館"&gt;1117&lt;/int&gt;
+        &lt;int name="山口県立山口図書館"&gt;1108&lt;/int&gt;
+      &lt;/lst&gt;
+    &lt;/facets&gt;
+  </extraResponseData>
+  <records>
+    <record>
+      <recordSchema>info:srw/schema/1/dc-v1.1</recordSchema>
+      <recordPacking>string</recordPacking>
+      <recordData>
+      &lt;srw_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:srw_dc="info:srw/schema/1/dc-v1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="info:srw/schema/1/dc-v1.1 http://www.loc.gov/standards/sru/dc-schema.xsd"&gt;
+          &lt;dc:title&gt;あー、いいのいいの。わたし好きな人いるから&lt;/dc:title&gt;
+          &lt;dc:creator&gt;早川 茉莉&lt;/dc:creator&gt;
+          &lt;dc:language&gt;jpn&lt;/dc:language&gt;
+      &lt;/srw_dc:dc&gt;
+    </recordData>
+      <recordPosition>1</recordPosition>
+    </record>
+    <record>
+      <recordSchema>info:srw/schema/1/dc-v1.1</recordSchema>
+      <recordPacking>string</recordPacking>
+      <recordData>
+      &lt;srw_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:srw_dc="info:srw/schema/1/dc-v1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="info:srw/schema/1/dc-v1.1 http://www.loc.gov/standards/sru/dc-schema.xsd"&gt;
+          &lt;dc:title&gt;嗚呼…歌い継がれる軍歌大全集&lt;/dc:title&gt;
+          &lt;dc:description&gt;[録音資料]&lt;/dc:description&gt;
+          &lt;dc:description&gt;一部モノラル収録・一部ライブ収録&lt;/dc:description&gt;
+          &lt;dc:publisher&gt;テイチクエンタテインメント&lt;/dc:publisher&gt;
+      &lt;/srw_dc:dc&gt;
+    </recordData>
+      <recordPosition>2</recordPosition>
+    </record>
+  </records>
+</searchRetrieveResponse>

@@ -1,0 +1,40 @@
+{
+  "steady_state_search": {
+    "requests": 1000,
+    "ok": 1000,
+    "errors": 0,
+    "concurrency": 50,
+    "wall_s": 15.63,
+    "rps": 64.0,
+    "latency_ms": {
+      "p50_ms": 498.5,
+      "p95_ms": 2310.4,
+      "p99_ms": 3531.3,
+      "avg_ms": 750.4,
+      "max_ms": 4805.0
+    },
+    "errors_sample": [],
+    "cache_hit": 1000,
+    "cache_miss": 0
+  },
+  "record_cache": {
+    "requests": 200,
+    "ok": 200,
+    "errors": 0,
+    "concurrency": 1,
+    "wall_s": 2.02,
+    "rps": 99.0,
+    "latency_ms": {
+      "p50_ms": 10.0,
+      "p95_ms": 12.8,
+      "p99_ms": 14.6,
+      "avg_ms": 10.0,
+      "max_ms": 21.7
+    },
+    "errors_sample": [],
+    "sample": "kokkai/122205367X00320261106_090"
+  },
+  "cold_misses": {
+    "skipped": "--skip-cold"
+  }
+}

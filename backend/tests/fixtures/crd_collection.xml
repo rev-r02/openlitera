@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<result_set>
+	<hit_num>37</hit_num>
+	<results_get_position>1</results_get_position>
+	<results_num>2</results_num>
+	<results_cd>0</results_cd>
+<result>
+		<collection>
+			<col-name>桜・花見（図書室特集コーナー）</col-name>
+			<pro-key>サクラ ハナミ</pro-key>
+			<reg-id>edoc2018図特05</reg-id>
+			<outline>桜の歴史や東京都内の花見の名所についての図書を特集コーナー設置。</outline>
+			<keyword>花見</keyword>
+			<keyword>桜</keyword>
+			<class type="NDC" version="10">479</class>
+			<class type="NDC" version="10">627</class>
+			<class type="NDC" version="10">38</class>
+			<system>
+				<reg-date>20200323003007</reg-date>
+				<lst-date>20261110104733</lst-date>
+				<sys-id>3000003119</sys-id>
+				<lib-id>4110007</lib-id>
+				<lib-name>東京都江戸東京博物館　図書室</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=col_view&amp;id=3000003119</url>
+		</collection>
+	</result>
+	<result>
+		<collection>
+			<col-name>桜を愛でる～花見の今昔～</col-name>
+			<pro-key>サクラ オ メデル ハナミ ノ コンジャク</pro-key>
+			<reg-id>edoc2008分特展04</reg-id>
+			<outline>会期:2009年3月20日～5月31日
+
+https://www.tatemonoen.jp/special/past_2008.php#event04
+(最終アクセス日:2020年3月31日)</outline>
+			<catalog>『桜を愛でる 花見の今昔」 東京都,江戸東京たてもの園/編 [真下祥幸/執筆]  東京都,江戸東京たてもの園  平成21年3月31日  M3666/TO-002/ 108</catalog>
+			<literature>『江戸東京たてもの園だより』 33 江戸東京たてもの園,東京都歴史文化財団/編  東京都歴史文化財団,江戸東京たてもの園  平成21年3月31日  M3666/TO-002/ 018-33</literature>
+			<keyword>桜</keyword>
+			<keyword>花見</keyword>
+			<class type="NDC" version="10">470</class>
+			<class type="NDC" version="10">386</class>
+			<system>
+				<reg-date>20200401003003</reg-date>
+				<lst-date>20250407104532</lst-date>
+				<sys-id>3000003217</sys-id>
+				<lib-id>4110007</lib-id>
+				<lib-name>東京都江戸東京博物館　図書室</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=col_view&amp;id=3000003217</url>
+		</collection>
+	</result>
+</result_set>

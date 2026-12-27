@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<OAI-PMH xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns="http://www.openarchives.org/OAI/2.0/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/ http://www.openarchives.org/OAI/2.0/OAI-PMH.xsd">
+  <responseDate>2026-11-29T03:27:37Z</responseDate>
+  <request verb="GetRecord" identifier="oai:ndlsearch.ndl.go.jp:R100000002-I027020250" metadataPrefix="oai_dc">https://ndlsearch.ndl.go.jp/api/oaipmh</request>
+  <GetRecord>
+    <record>
+      <header>
+        <identifier>oai:ndlsearch.ndl.go.jp:R100000002-I027020250</identifier>
+        <datestamp>2026-11-20T15:49:07Z</datestamp>
+        <setSpec>book</setSpec>
+        <setSpec>iss-ndl-opac</setSpec>
+        <setSpec>iss-ndl-opac-bib</setSpec>
+        <setSpec>iss-ndl-opac-national</setSpec>
+      </header>
+      <metadata>
+        <oai_dc:dc xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:oai_dc="http://www.openarchives.org/OAI/2.0/oai_dc/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.openarchives.org/OAI/2.0/oai_dc/ http://www.openarchives.org/OAI/2.0/oai_dc.xsd">
+          <dc:title>漢語形容動詞辞典</dc:title>
+          <dc:creator>李仁淳 編著</dc:creator>
+          <dc:subject>日本語--用言</dc:subject>
+          <dc:publisher>J&amp;C</dc:publisher>
+          <dc:language>jpn</dc:language>
+        </oai_dc:dc>
+      </metadata>
+    </record>
+  </GetRecord>
+</OAI-PMH>

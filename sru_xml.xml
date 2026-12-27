@@ -1,0 +1,304 @@
+<searchRetrieveResponse xmlns="http://www.loc.gov/zing/srw/">
+  <version>1.2</version>
+  <numberOfRecords>78036</numberOfRecords>
+  <nextRecordPosition>2</nextRecordPosition>
+  <extraResponseData>
+    <facets>
+      <lst name="REPOSITORY_NO">
+        <int name="R100000002">27358</int>
+        <int name="R000000004">15547</int>
+        <int name="R100000136">10313</int>
+        <int name="R100000001">7816</int>
+        <int name="R100000094">3672</int>
+        <int name="R000000025">2583</int>
+        <int name="R100000039">2149</int>
+        <int name="R100000103">1458</int>
+        <int name="R000000038">919</int>
+        <int name="R100000102">853</int>
+        <int name="R100000086">627</int>
+        <int name="R100000151">490</int>
+        <int name="R100000038">404</int>
+        <int name="R100000137">323</int>
+        <int name="R100000134">288</int>
+        <int name="R000000054">281</int>
+        <int name="R100000113">239</int>
+        <int name="R000000202">234</int>
+        <int name="R100000133">207</int>
+        <int name="R100000146">195</int>
+        <int name="R100000140">181</int>
+        <int name="R000000196">168</int>
+        <int name="R000000050">154</int>
+        <int name="R000000035">138</int>
+        <int name="R100000074">132</int>
+        <int name="R100000107">122</int>
+        <int name="R100000147">120</int>
+        <int name="R100000128">104</int>
+        <int name="R000000016">86</int>
+        <int name="R100000138">84</int>
+        <int name="R100000105">76</int>
+        <int name="R100000092">74</int>
+        <int name="R100000098">70</int>
+        <int name="R100000126">68</int>
+        <int name="R000000062">61</int>
+        <int name="R100000049">56</int>
+        <int name="R100000100">55</int>
+        <int name="R000000014">40</int>
+        <int name="R000000199">36</int>
+        <int name="R000000058">24</int>
+        <int name="R000000020">20</int>
+        <int name="R000000059">18</int>
+        <int name="R100000150">17</int>
+        <int name="R100000088">16</int>
+        <int name="R000000205">15</int>
+        <int name="R100000097">12</int>
+        <int name="R100000135">12</int>
+        <int name="R100000143">12</int>
+        <int name="R100000144">12</int>
+        <int name="R100000114">8</int>
+      </lst>
+      <lst name="NDC">
+        <int name="+">81</int>
+        <int name="0">557</int>
+        <int name="1">385</int>
+        <int name="2">3749</int>
+        <int name="3">1685</int>
+        <int name="4">791</int>
+        <int name="5">327</int>
+        <int name="6">540</int>
+        <int name="7">3567</int>
+        <int name="8">108</int>
+        <int name="9">8948</int>
+        <int name="A">63</int>
+        <int name="B">1</int>
+        <int name="C">11</int>
+        <int name="D">6</int>
+        <int name="E">14</int>
+        <int name="F">14</int>
+        <int name="G">11</int>
+        <int name="H">72</int>
+        <int name="J">1</int>
+        <int name="K">262</int>
+        <int name="L">12</int>
+        <int name="M">14</int>
+        <int name="N">62</int>
+        <int name="Q">2</int>
+        <int name="S">113</int>
+        <int name="T">374</int>
+        <int name="V">1</int>
+        <int name="０">315</int>
+        <int name="１">4</int>
+        <int name="２">96</int>
+        <int name="３">109</int>
+        <int name="４">14</int>
+        <int name="５">6</int>
+        <int name="６">43</int>
+        <int name="７">24</int>
+        <int name="８">2</int>
+        <int name="９">65</int>
+        <int name="Ｃ">16</int>
+        <int name="ｳ">4</int>
+        <int name="ｴ">13</int>
+      </lst>
+      <lst name="ISSUED_DATE">
+        <int name="0700">1</int>
+        <int name="1000">35</int>
+        <int name="1117">1</int>
+        <int name="1118">1</int>
+        <int name="1200">2</int>
+        <int name="1296">1</int>
+        <int name="1392">1</int>
+        <int name="1496">1</int>
+        <int name="1500">1</int>
+        <int name="1503">1</int>
+        <int name="1519">1</int>
+        <int name="1533">1</int>
+        <int name="1534">1</int>
+        <int name="1539">1</int>
+        <int name="1552">2</int>
+        <int name="1553">2</int>
+        <int name="1564">1</int>
+        <int name="1565">2</int>
+        <int name="1566">2</int>
+        <int name="1574">5</int>
+        <int name="1580">1</int>
+        <int name="1581">1</int>
+        <int name="1586">3</int>
+        <int name="1587">1</int>
+        <int name="1588">1</int>
+        <int name="1590">2</int>
+        <int name="1600">61</int>
+        <int name="1602">3</int>
+        <int name="1604">1</int>
+        <int name="1605">2</int>
+        <int name="1615">1</int>
+        <int name="1618">1</int>
+        <int name="1620">2</int>
+        <int name="1623">2</int>
+        <int name="1626">1</int>
+        <int name="1629">1</int>
+        <int name="1635">4</int>
+        <int name="1636">4</int>
+        <int name="1639">2</int>
+        <int name="1642">2</int>
+        <int name="1643">1</int>
+        <int name="1644">1</int>
+        <int name="1646">2</int>
+        <int name="1648">2</int>
+        <int name="1649">4</int>
+        <int name="1651">4</int>
+        <int name="1652">12</int>
+        <int name="1653">4</int>
+        <int name="1654">4</int>
+        <int name="1656">1</int>
+      </lst>
+      <lst name="LIBRARY">
+        <int name="国立国会図書館">42628</int>
+        <int name="大阪市立図書館">3859</int>
+        <int name="横浜市立図書館">3227</int>
+        <int name="さいたま市立中央図書館">2952</int>
+        <int name="岡山県立図書館">2704</int>
+        <int name="静岡市立中央図書館">2581</int>
+        <int name="長崎県立長崎図書館">2546</int>
+        <int name="堺市立中央図書館">2479</int>
+        <int name="秋田県立図書館">2418</int>
+        <int name="滋賀県立図書館">2382</int>
+        <int name="札幌市中央図書館">2308</int>
+        <int name="大阪府立中央図書館">2297</int>
+        <int name="広島市立中央図書館">2285</int>
+        <int name="東京都立中央図書館">2186</int>
+        <int name="名古屋市図書館">2183</int>
+        <int name="千葉市中央図書館">2145</int>
+        <int name="北海道立図書館">2019</int>
+        <int name="サピエ図書館">1911</int>
+        <int name="鳥取県立図書館">1881</int>
+        <int name="大分県立図書館">1827</int>
+        <int name="川崎市立図書館">1814</int>
+        <int name="徳島県立図書館">1729</int>
+        <int name="石川県立図書館">1657</int>
+        <int name="福井県立図書館">1622</int>
+        <int name="茨城県立図書館">1587</int>
+        <int name="相模原市立図書館">1572</int>
+        <int name="愛知県図書館">1564</int>
+        <int name="香川県立図書館">1564</int>
+        <int name="宮城県図書館">1531</int>
+        <int name="佐賀県立図書館">1525</int>
+        <int name="和歌山県立図書館">1501</int>
+        <int name="福島県立図書館">1401</int>
+        <int name="京都府立図書館">1384</int>
+        <int name="神奈川近代文学館">1330</int>
+        <int name="青森県立図書館">1309</int>
+        <int name="東京都立多摩図書館">1299</int>
+        <int name="福岡市総合図書館">1268</int>
+        <int name="福岡県立図書館">1262</int>
+        <int name="新潟県立図書館">1245</int>
+        <int name="山梨県立図書館">1237</int>
+        <int name="広島県立図書館">1210</int>
+        <int name="神奈川県立図書館">1208</int>
+        <int name="島根県立図書館">1182</int>
+        <int name="鹿児島県立図書館">1172</int>
+        <int name="富山県立図書館">1164</int>
+        <int name="岐阜県図書館">1155</int>
+        <int name="三重県立図書館">1152</int>
+        <int name="群馬県立図書館">1144</int>
+        <int name="高知県立図書館">1117</int>
+        <int name="山口県立山口図書館">1108</int>
+      </lst>
+    </facets>
+  </extraResponseData>
+  <records>
+    <record>
+      <recordSchema>info:srw/schema/1/dc-v1.1</recordSchema>
+      <recordPacking>xml</recordPacking>
+      <recordData>
+        <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#" xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:dcndl="http://ndl.go.jp/dcndl/terms/" xmlns:foaf="http://xmlns.com/foaf/0.1/" xmlns:owl="http://www.w3.org/2002/07/owl#">
+          <dcndl:BibAdminResource rdf:about="https://ndlsearch.ndl.go.jp/books/R000000004-I028071794">
+            <dcndl:catalogingStatus>C7</dcndl:catalogingStatus>
+            <dcterms:description>type : article</dcterms:description>
+            <dcndl:bibRecordCategory>R000000004</dcndl:bibRecordCategory>
+            <dcndl:bibRecordSubCategory>632</dcndl:bibRecordSubCategory>
+            <dcndl:rights rdf:resource="https://creativecommons.org/licenses/by/4.0/" rdfs:label="CC BY（表示）"/>
+            <dcndl:record rdf:resource="https://ndlsearch.ndl.go.jp/books/R000000004-I028071794#material"/>
+            <dcterms:provenance>
+              <rdf:Description rdf:about="https://ndlsearch.ndl.go.jp">
+                <foaf:name xml:lang="ja">国立国会図書館雑誌記事索引</foaf:name>
+                <foaf:name xml:lang="en">Japanese Periodical Index</foaf:name>
+                <dcndl:transcription>コクリツコッカイトショカンザッシキジサクイン</dcndl:transcription>
+                <dcterms:contributor>国立国会図書館</dcterms:contributor>
+                <dcndl:bibRecordCategory>R000000004</dcndl:bibRecordCategory>
+              </rdf:Description>
+            </dcterms:provenance>
+          </dcndl:BibAdminResource>
+          <dcndl:BibResource rdf:about="https://ndlsearch.ndl.go.jp/books/R000000004-I028071794#material">
+            <rdfs:seeAlso rdf:resource="http://id.ndl.go.jp/bib/028071794"/>
+            <dcterms:identifier rdf:datatype="http://ndl.go.jp/dcndl/terms/NDLBibID">028071794</dcterms:identifier>
+            <dcterms:title>あー、いいのいいの。わたし好きな人いるから</dcterms:title>
+            <dc:title>
+              <rdf:Description>
+                <rdf:value>あー、いいのいいの。わたし好きな人いるから</rdf:value>
+                <dcndl:transcription>アー 、 イイ ノ イイ ノ 。 ワタシ スキ ナ ヒト イル カラ</dcndl:transcription>
+              </rdf:Description>
+            </dc:title>
+            <dcndl:seriesTitle>
+              <rdf:Description>
+                <rdf:value>特集 こうの史代 : 『夕凪の街 桜の国』『この世界の片隅に』『ぼおるぺん古事記』から『日の鳥』へ</rdf:value>
+                <dcndl:transcription>トクシュウ コウ ノ シダイ : 『 ユウナギ ノ マチ サクラ ノ クニ 』 『 コノ セカイ ノ カタスミ ニ 』 『 ボオル ペンコジキ 』 カラ 『 ヒ ノ トリ 』 エ</dcndl:transcription>
+              </rdf:Description>
+            </dcndl:seriesTitle>
+            <dcterms:creator>
+              <foaf:Agent>
+                <foaf:name>早川 茉莉</foaf:name>
+              </foaf:Agent>
+            </dcterms:creator>
+            <dc:creator>早川 茉莉</dc:creator>
+            <dcterms:publisher>
+              <foaf:Agent>
+                <foaf:name>東京 : 青土社</foaf:name>
+              </foaf:Agent>
+            </dcterms:publisher>
+            <dcndl:publicationPlace rdf:datatype="http://purl.org/dc/terms/ISO3166">JP</dcndl:publicationPlace>
+            <dcterms:date>48(16)=690:2016.11</dcterms:date>
+            <dcterms:issued rdf:datatype="http://purl.org/dc/terms/W3CDTF">2016-11</dcterms:issued>
+            <dcterms:subject rdf:resource="http://id.ndl.go.jp/class/ndlc/ZK24"/>
+            <dcterms:language rdf:datatype="http://purl.org/dc/terms/ISO639-2">jpn</dcterms:language>
+            <dcndl:materialType rdf:resource="http://ndl.go.jp/ndltype/Article" rdfs:label="記事・論文"/>
+            <dcndl:publicationName>
+              <rdf:Description>
+                <rdf:value>ユリイカ = Eureka</rdf:value>
+                <dcndl:publicationVolume>48</dcndl:publicationVolume>
+                <dcndl:number>16</dcndl:number>
+                <dcndl:issue>690</dcndl:issue>
+                <dcndl:pageRange>196-201</dcndl:pageRange>
+              </rdf:Description>
+            </dcndl:publicationName>
+            <dcterms:audience>一般</dcterms:audience>
+            <dcterms:isPartOf rdf:resource="https://id.ndl.go.jp/bib/000000023644"/>
+            <dcterms:isPartOf rdf:resource="http://iss.ndl.go.jp/issn/13425641"/>
+            <dcterms:isPartOf rdf:resource="http://iss.ndl.go.jp/issnl/13425641"/>
+            <dcndl:record rdf:resource="https://ndlsearch.ndl.go.jp/books/R000000004-I028071794#item"/>
+            <dcndl:record rdf:resource="https://ndlsearch.ndl.go.jp/books/R100000136-I1521417755105957120#item"/>
+          </dcndl:BibResource>
+          <dcndl:Item rdf:about="https://ndlsearch.ndl.go.jp/books/R000000004-I028071794#item">
+            <dcndl:holdingAgent>
+              <foaf:Agent>
+                <foaf:name xml:lang="ja">国立国会図書館</foaf:name>
+                <dcterms:identifier rdf:datatype="http://ndl.go.jp/dcndl/terms/NDLLibCode">0000</dcterms:identifier>
+              </foaf:Agent>
+            </dcndl:holdingAgent>
+            <rdfs:seeAlso rdf:resource="https://ndlsearch.ndl.go.jp/books/R000000004-I028071794"/>
+            <rdfs:seeAlso rdf:resource="http://id.ndl.go.jp/bib/028071794"/>
+            <dcterms:identifier rdf:datatype="http://ndl.go.jp/dcndl/terms/NDLBibID">028071794</dcterms:identifier>
+            <dcndl:callNumber>Z13-1137</dcndl:callNumber>
+            <dcndl:materialType rdf:resource="http://ndl.go.jp/ndltype/Article" rdfs:label="記事・論文"/>
+          </dcndl:Item>
+          <dcndl:Item rdf:about="https://ndlsearch.ndl.go.jp/books/R100000136-I1521417755105957120#item">
+            <rdfs:seeAlso rdf:resource="https://cir.nii.ac.jp/crid/1521417755105957120"/>
+            <rdfs:seeAlso rdf:resource="http://id.ndl.go.jp/bib/028071794"/>
+            <dcterms:identifier rdf:datatype="http://ndl.go.jp/dcndl/terms/NDLBibID">028071794</dcterms:identifier>
+            <dcndl:materialType rdf:resource="http://ndl.go.jp/ndltype/Article" rdfs:label="記事・論文"/>
+          </dcndl:Item>
+        </rdf:RDF>
+      </recordData>
+      <recordPosition>1</recordPosition>
+    </record>
+  </records>
+</searchRetrieveResponse>

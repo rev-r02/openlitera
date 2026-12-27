@@ -1,0 +1,65 @@
+{
+ "numberOfRecords": 1,
+ "numberOfReturn": 1,
+ "startRecord": 1,
+ "nextRecordPosition": null,
+ "meetingRecord": [
+  {
+   "issueID": "122215254X00120261005",
+   "imageKind": "会議録",
+   "searchObject": 0,
+   "session": 222,
+   "nameOfHouse": "参議院",
+   "nameOfMeeting": "本会議",
+   "issue": "第1号",
+   "date": "2026-10-05",
+   "closing": null,
+   "speechRecord": [
+    {
+     "speechID": "122215254X00120261005_000",
+     "speechOrder": 0,
+     "speaker": "会議録情報",
+     "speakerYomi": null,
+     "speakerGroup": null,
+     "speakerPosition": null,
+     "speakerRole": null,
+     "speech": "令和八年十月五日（月曜日）\r\n　　　午前十時一分開議\r\n　　　　━━━━━━━━━━━━━\r\n○議事日程　第一号\r\n　　令和八年十月五日\r\n　　　午前十時開議\r\n　第一　議席の指定\r\n　第二　常任委員長の選挙\r\n　第三　情報監視審査会委員の選任\r\n　第四　会期の件\r\n　第五　国務大臣の演説に関する件\r\n　　　　━━━━━━━━━━━━━\r\n○本日の会議に付した案件\r\n　一、日程第一\r\n　一、常任委員長辞任の件\r\n　一、日程第二\r\n　一、特別委員会設置の件\r\n　一、情報監視審査会委員辞任の件\r\n　一、日程第三より第五まで\r\n　　　　　─────・─────",
+     "startPage": 0,
+     "createTime": "2026-11-10 01:00:28",
+     "updateTime": "2026-11-10 01:00:28",
+     "speechURL": "https://kokkai.ndl.go.jp/txt/122215254X00120261005/0"
+    },
+    {
+     "speechID": "122215254X00120261005_001",
+     "speechOrder": 1,
+     "speaker": "関口昌一",
+     "speakerYomi": "せきぐちまさかず",
+     "speakerGroup": "各派に属しない議員",
+     "speakerPosition": "議長",
+     "speakerRole": null,
+     "speech": "○議長（関口昌一君）　第二百二十二回国会は本日召集されました。\r\n　これより会議を開きます。\r\n　日程第一　議席の指定\r\n　議長は、本院規則第十四条の規定により、諸君の議席をただいまの仮議席のとおりに指定いたします。\r\n　　　　　─────・─────",
+     "startPage": 0,
+     "createTime": "2026-11-10 01:00:28",
+     "updateTime": "2026-11-10 01:00:28",
+     "speechURL": "https://kokkai.ndl.go.jp/txt/122215254X00120261005/1"
+    },
+    {
+     "speechID": "122215254X00120261005_002",
+     "speechOrder": 2,
+     "speaker": "関口昌一",
+     "speakerYomi": "せきぐちまさかず",
+     "speakerGroup": "各派に属しない議員",
+     "speakerPosition": "議長",
+     "speakerRole": null,
+     "speech": "○議長（関口昌一君）　この際、常任委員長の辞任についてお諮りいたします。\r\n　内閣委員長北村経夫君、総務委員長吉川沙織君、法務委員長伊藤孝江君、外交防衛委員長里見隆治君、文教科学委員長熊谷裕人君、厚生労働委員長小川克巳君、経済産業委員長浜口誠君、国土交通委員長辻元清美君、決算委員長西田昌司君、行政監視委員長芳賀道也君から、それぞれ常任委員長を辞任いたしたいとの申出がございました。\r\n　いずれも許可することに御異議ございませんか。\r\n　　　〔「異議なし」と呼ぶ者あり〕",
+     "startPage": 0,
+     "createTime": "2026-11-10 01:00:28",
+     "updateTime": "2026-11-10 01:00:28",
+     "speechURL": "https://kokkai.ndl.go.jp/txt/122215254X00120261005/2"
+    }
+   ],
+   "meetingURL": "https://kokkai.ndl.go.jp/txt/122215254X00120261005",
+   "pdfURL": null
+  }
+ ]
+}

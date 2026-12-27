@@ -1,0 +1,114 @@
+/* ---------- Prototype screen switcher ---------- */
+
+.app {
+  height: calc(100vh - 52px);
+}
+
+.proto-dock {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 52px;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 0 16px;
+  background: #171612;
+  color: #f4efe6;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.proto-dock-title {
+  flex: none;
+  font-size: 10.5px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(244, 239, 230, 0.55);
+}
+
+.proto-dock-items {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.proto-dock-items::-webkit-scrollbar {
+  display: none;
+}
+
+.proto-dock-btn {
+  flex: none;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: rgba(244, 239, 230, 0.72);
+  font: inherit;
+  font-size: 11.5px;
+  padding: 6px 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.proto-dock-btn b {
+  font-size: 10px;
+  letter-spacing: 0.06em;
+  color: rgba(244, 239, 230, 0.42);
+}
+
+.proto-dock-btn:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+
+.proto-dock-btn.active {
+  background: #f4efe6;
+  border-color: #f4efe6;
+  color: #171612;
+}
+
+.proto-dock-btn.active b {
+  color: #8a6d3b;
+}
+
+.proto-mobile-stage {
+  height: calc(100vh - 52px);
+  overflow: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  padding: 22px 16px 32px;
+  background: var(--surface-3);
+}
+
+.proto-mobile-caption {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.proto-mobile-caption b {
+  font-size: 13px;
+  color: var(--ink);
+}
+
+.proto-mobile-frame {
+  flex: none;
+  border-radius: 34px;
+  padding: 8px;
+  background: #171612;
+  box-shadow: 0 24px 60px rgba(23, 22, 18, 0.28);
+}
+
+.proto-mobile-frame .mobile-frame {
+  border-radius: 27px;
+}

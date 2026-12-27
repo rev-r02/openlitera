@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<result_set>
+	<hit_num>843</hit_num>
+	<results_get_position>1</results_get_position>
+	<results_num>1</results_num>
+	<results_cd>0</results_cd>
+<result>
+		<profile>
+			<lib-type>42</lib-type>
+			<lib-name>航空図書館</lib-name>
+			<abbr>航空図書館</abbr>
+			<pro-key>コウクウトショカン</pro-key>
+			<zip-code>105-0004</zip-code>
+			<add-pref>東京都</add-pref>
+			<add-city>港区</add-city>
+			<add-street>新橋1-18-1　航空会館６階</add-street>
+			<tel1>03-3502-1205</tel1>
+			<e-mail>library@aero.or.jp</e-mail>
+			<lib-url>http://www.aero.or.jp/culture/library/</lib-url>
+			<open-info>開館時間：月曜日～金曜日　午前１０時～午後５時
+休館日：土・日曜日、祝祭日、年末年始、特別整理期間</open-info>
+			<restriction>閲覧：無料公開制（入館時に入館票の要記入）
+館外貸出：有料登録制（詳細はWEBサイト参照）
+複写サービス：有料（一部、複写サービスの対象外の貴重資料あり）</restriction>
+			<outline>全国でも唯一の航空宇宙に関わる専門図書館として１９５５年（昭和３０年）に設立され、日本航空協会が運営を行っています。</outline>
+			<feature>館内には約２万３千冊の洋書・和書を問わず航空宇宙に関わる図書を収蔵しています。
+航空に詳しいスタッフが利用者の様々な疑問、研究調査、進路相談、取材協力等に対応いたします。</feature>
+			<notes>当館の資料を使って、学習・調査研究をする閲覧席がありますが、
+自習スペースはありませんので、席のみのご利用はご遠慮ください。</notes>
+			<access>・JR 山手線・京浜東北線：新橋駅(徒歩5分)
+・地下鉄 都営三田線：内幸町駅（徒歩１分）
+　　　　 日比谷線・有楽町線・千代田線：日比谷駅（徒歩７分）</access>
+			<isil>JP-1005555</isil>
+			<system>
+				<reg-date>20230516114841</reg-date>
+				<lst-date>20230522142110</lst-date>
+				<lib-id>4200012</lib-id>
+				<lib-name>航空図書館</lib-name>
+				<file-num>0</file-num>
+			</system>
+			<url>https://crd.ndl.go.jp/reference/detail?page=pro_view&amp;id=4200012</url>
+		</profile>
+	</result>
+</result_set>

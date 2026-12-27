@@ -1,0 +1,64 @@
+# Прод-конфигурация NDL Research.
+#
+# Запуск (обычно через deploy/deploy.sh):
+#   docker compose -f docker-compose.prod.yml --env-file .env.prod up -d --build
+#
+# Отличия от docker-compose.yml (разработка):
+#   - нет dev-сервиса и публикации API наружу: web слушает только 127.0.0.1,
+#     а TLS терминирует nginx на хосте (сертификат Certbot);
+#   - админский токен обязателен (NDL_ADMIN_TOKEN из .env.prod);
+#   - данные лежат в ${NDL_DATA_DIR:-./data} на хосте и переживают
+#     перезапуск контейнеров: Redis (AOF) и задания харвестинга (SQLite);
+#   - логи с ротацией, чтобы json-файлы не заняли весь диск.
+name: ndl-research
+
+x-logging: &logging
+  driver: json-file
+  options:
+    max-size: "10m"
+    max-file: "3"
+
+services:
+  api:
+    build:
+      context: ./backend
+    environment:
+      NDL_REDIS_URL: redis://redis:6379/0
+      NDL_HARVEST_DB: /data/harvest.db
+      NDL_ADMIN_TOKEN: ${NDL_ADMIN_TOKEN:?задайте NDL_ADMIN_TOKEN в .env.prod}
+      NDL_CORS_ORIGINS: '["https://${NDL_DOMAIN:-openlitera.ru}"]'
+      NDL_DEBUG: "false"
+      WEB_CONCURRENCY: "1"
+    volumes:
+      - ${NDL_DATA_DIR:-./data}/harvest:/data
+    depends_on:
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+    logging: *logging
+
+  web:
+    build:
+      context: ./visualization
+    ports:
+      # Только localhost: снаружи доступ идёт через nginx на хосте (443).
+      - "127.0.0.1:${NDL_WEB_PORT:-8080}:80"
+    depends_on:
+      api:
+        condition: service_healthy
+    restart: unless-stopped
+    logging: *logging
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes", "--appendfsync", "everysec", "--save", "60", "1"]
+    volumes:
+      - ${NDL_DATA_DIR:-./data}/redis:/data
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 10s
+      timeout: 3s
+      retries: 5
+      start_period: 5s
+    restart: unless-stopped
+    logging: *logging
