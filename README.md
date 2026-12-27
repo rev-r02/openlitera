@@ -249,15 +249,28 @@ python3 scripts/check_workers_harvest.py        # целостность /harves
 
 Односерверный контур: Docker Compose + nginx на хосте с сертификатом Certbot.
 Домен по умолчанию — `openlitera.ru` (другой задаётся `--domain`).
+Репозиторий: [github.com/rev-r02/openlitera](https://github.com/rev-r02/openlitera),
+публичный, рабочая ветка — `main`.
+
 Всё делает `deploy/deploy.sh` (запускать от root):
 
 ```bash
 # из клона репозитория (домен openlitera.ru подставляется сам)
+git clone https://github.com/rev-r02/openlitera.git
+cd openlitera
 sudo deploy/deploy.sh
 
 # либо скрипт скачивается из репозитория и сам его клонирует
-curl -fsSL https://raw.githubusercontent.com/<org>/<repo>/main/deploy/deploy.sh \
-  | sudo bash -s -- --repo-url https://github.com/<org>/<repo>.git
+curl -fsSL https://raw.githubusercontent.com/rev-r02/openlitera/main/deploy/deploy.sh \
+  | sudo bash -s -- --repo-url https://github.com/rev-r02/openlitera.git
+```
+
+Обновление на том же сервере — повторный запуск: код обновляется
+`git fetch` + `git reset --hard origin/main`, а данные в `<каталог>/data`
+и админ-токен в `.env.prod` сохраняются:
+
+```bash
+cd /opt/ndl-research && sudo deploy/deploy.sh
 ```
 
 Сертификат Certbot ожидается в `/etc/letsencrypt/live/openlitera.ru/`

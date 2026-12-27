@@ -7,9 +7,11 @@
 # Запуск из клона репозитория:
 #   sudo deploy/deploy.sh
 #
+# Репозиторий: https://github.com/rev-r02/openlitera (ветка main)
+#
 # Запуск без клона (скрипт скачивается из репозитория):
-#   curl -fsSL https://raw.githubusercontent.com/<org>/<repo>/main/deploy/deploy.sh \
-#     | sudo bash -s -- --repo-url https://github.com/<org>/<repo>.git
+#   curl -fsSL https://raw.githubusercontent.com/rev-r02/openlitera/main/deploy/deploy.sh \
+#     | sudo bash -s -- --repo-url https://github.com/rev-r02/openlitera.git
 #
 # Повторный запуск обновляет код и перезапускает сервисы; данные в $NDL_DATA_DIR
 # (по умолчанию <каталог проекта>/data) сохраняются.

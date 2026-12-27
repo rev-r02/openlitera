@@ -776,6 +776,8 @@ security:
   данные не теряют, незавершённые задания поднимаются как `failed`;
 - `NDL_ADMIN_TOKEN` обязателен и хранится в `.env.prod` (chmod 600), который
   создаёт `deploy/deploy.sh`;
+- код берётся из репозитория [github.com/rev-r02/openlitera](https://github.com/rev-r02/openlitera)
+  (ветка `main`);
 - обновление — повторный запуск `deploy/deploy.sh`: `git fetch` + `reset --hard`
   ветки, `docker compose up -d --build`;
 - логи контейнеров — `json-file` с ротацией (10 МБ × 3 файла).
